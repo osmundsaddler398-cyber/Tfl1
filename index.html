@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TFL League</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>TFL - Pure Soccer League</header>
+
+<div class="section">
+  <button class="slide-in" onclick="showSection('league-tables')">League Table</button>
+  <button id="top-scorers-btn" class="btn">Top Scorers</button>
+  <button class="slide-in" onclick="showSection('teams-section')">Teams</button>
+<button class="slide-in" onclick="showSection('fixtures-section')">Fixtures</button>
+<button class="slide-in" onclick="showSection('team-of-season')">Team Of The Season </button>
+<button class="slide-in" onclick="showSection('news-section')">News</button>
+<button class="slide-in ucl-btn" onclick="showSection('ucl-section')">UCL</button>
+
+</div>
+
+<!-- HOME SECTION -->
+<div id="home" class="section home-section">
+  <div class="home-content">
+    <div class="home-text">
+      <h1 class="home-title">Welcome to TFL League</h1>
+      <p class="home-subtitle">The Ultimate Football Experience</p>
+      <p class="home-description">
+        Explore the best football leagues from around the world. Compete with top teams from 
+        Premier League, La Liga, Serie A, Bundesliga, and Brazil Serie A. Track top scorers, 
+        check live standings, and manage your favorite teams.
+      </p>
+      <div class="home-features">
+        <div class="feature-item">
+          <p class="feature-title">5 Leagues</p>
+          <p class="feature-text">Global competition</p>
+        </div>
+        <div class="feature-item">
+          <p class="feature-title">20 Teams</p>
+          <p class="feature-text">Elite clubs</p>
+        </div>
+        <div class="feature-item">
+          <p class="feature-title">Live Standings</p>
+          <p class="feature-text">Real-time updates</p>
+        </div>
+      </div>
+    </div>
+    <div class="home-logo">
+      <img src="logo.png" alt="TFL League Logo" class="logo-image">
+    </div>
+  </div>
+</div>
+
+<!-- LEAGUE TABLES SECTION -->
+<div id="league-tables" class="section" style="display: none;">
+  <h2>League Tables</h2>
+
+  <!-- PREMIER LEAGUE -->
+  <div class="league-container">
+    <h3 class="league-name">Premier League</h3>
+    <table class="league-table">
+      <thead>
+        <tr>
+          <th>Team</th>
+          <th>MP</th>
+          <th>W</th>
+          <th>D</th>
+          <th>L</th>
+          <th>Pts</th>
+        </tr>
+      </thead>
+      <tbody id="premier-body">
+      </tbody>
+    </table>
+  </div>
+  <div class="league-container">
+    <h3 class="league-name">La Liga</h3>
+    <table class="league-table">
+      <thead>
+        <tr>
+          <th>Team</th>
+          <th>MP</th>
+          <th>W</th>
+          <th>D</th>
+          <th>L</th>
+          <th>Pts</th>
+        </tr>
+      </thead>
+      <tbody id="laliga-body">
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SERIE A -->
+  <div class="league-container">
+    <h3 class="league-name">Serie A</h3>
+    <table class="league-table">
+      <thead>
+        <tr>
+          <th>Team</th>
+          <th>MP</th>
+          <th>W</th>
+          <th>D</th>
+          <th>L</th>
+          <th>Pts</th>
+        </tr>
+      </thead>
+      <tbody id="seriea-body">
+      </tbody>
+    </table>
+  </div>
+
+  <!-- BUNDESLIGA -->
+  <div class="league-container">
+    <h3 class="league-name">Bundesliga</h3>
+    <table class="league-table">
+      <thead>
+        <tr>
+          <th>Team</th>
+          <th>MP</th>
+          <th>W</th>
+          <th>D</th>
+          <th>L</th>
+          <th>Pts</th>
+        </tr>
+      </thead>
+      <tbody id="bundesliga-body">
+      </tbody>
+    </table>
+  </div>
+
+  <!-- BRAZIL SERIE A -->
+  <div class="league-container">
+    <h3 class="league-name">Brazil Serie A</h3>
+    <table class="league-table">
+      <thead>
+        <tr>
+          <th>Team</th>
+          <th>MP</th>
+          <th>W</th>
+          <th>D</th>
+          <th>L</th>
+          <th>Pts</th>
+        </tr>
+      </thead>
+      <tbody id="brazil-body">
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- TOP SCORERS SECTION -->
+<div id="scorers-section" class="section" style="display: none;">
+  <h2>Top Scorers</h2>
+  <table class="scorers-table">
+    <thead>
+      <tr>
+        <th>Player Name</th>
+        <th>Club</th>
+        <th>Goals</th>
+      </tr>
+    </thead>
+    <tbody id="scorers-body">
+    </tbody>
+  </table>
+</div>
+
+</div>
+
+<!-- NEWS SECTION -->
+<div id="news-section" class="section" style="display: none;">
+  <h2>Latest News</h2>
+
+  <div class="news-container">
+    <div class="news-item">
+      <h3 class="news-title">Transfer Rumors</h3>
+      <p class="news-text">Reports suggest Leverkusen are eyeing a new striker ahead of the Latest Transfer.</p>
+      <span class="news-date">22 March 2026</span>
+    </div>
+
+    <div class="news-item">
+      <h3 class="news-title">Match Preview</h3>
+      <p class="news-text">Barcelona prepare for their clash with Atletico Madrid, with key players returning from World Cup .</p>
+      <span class="news-date">22 March 2026</span>
+    </div>
+
+    <div class="news-item">
+      <h3 class="news-title">League Update</h3>
+      <p class="news-text">The Premier League announces fixture adjustments due to international commitments.</p>
+      <span class="news-date">23 March 2026</span>
+     </div>
+
+
+     <div class="news-item">
+      <h3 class="news-title">Ballon D'or Winner</h3>
+      <p class="news-text">Yagami Wins The Ballon D'or!</p>
+      <span class="news-date">22 March 2026</span>
+     </div>
+
+
+    
+  </div>
+</div>
+
+
+
+<!-- TEAM OF THE SEASON SECTION -->
+<div id="team-of-season" class="section" style="display:none;">
+  <h2>Team of the Season</h2>
+
+  <div class="tos-formation">
+    <!-- Forwards -->
+    <div class="tos-row">
+      <div class="tos-player">Forward: Bryulo</div>
+      <div class="tos-player">Forward: Yagami</div>
+      <div class="tos-player">Forward: Kyo</div>
+    </div>
+
+    <!-- Midfielders -->
+    <div class="tos-row">
+      <div class="tos-player">Midfielder: Sandrexxa</div>
+      <div class="tos-player">Midfielder: Vertyxo</div>
+    </div>
+
+    <!-- Defenders -->
+    <div class="tos-row">
+      <div class="tos-player">Left Back: Cragety</div>
+      <div class="tos-player">Defender: Nyx</div>
+      <div class="tos-player">Defender: Gogota</div>
+      <div class="tos-player">Right Back: Maino</div>
+    </div>
+
+    <!-- Goalkeeper -->
+    <div class="tos-row">
+      <div class="tos-player">Goalkeeper: Jayoma</div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+<!-- FIXTURES SECTION -->
+<div id="fixtures-section" class="section" style="display: none;">
+  <h2>Upcoming Fixtures</h2>
+
+  <div class="league-container">
+    <h3 class="league-name">Fixtures 26-27 March 2026</h3>
+    <table class="league-table">
+      <thead><tr><th>Home Team</th><th>Away Team</th><th>Date</th><th>Time</th></tr></thead>
+      <tbody>
+        <tr><td>VillaReal</td><td>Manchester City</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Borrusia Dortmund</td><td>Ac Milan</td><td>26-27 March 2026 </td><td>TBD</td></tr>
+        <tr><td>RB Leipzig</td><td>Barcelona</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Atalanta</td><td>Inter Milan</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Real Madrid</td><td>Manchester United</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Santos</td><td>Chelsea</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Flamengo</td><td>Bayern leverkusen</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Juventus</td><td>Las Palmeras</td><td>24-25 Mar 2026</td><td>TBD</td></tr>
+        <tr><td>Liverpool</td><td>Bayern leverkusen</td><td>24-25 Mar 2026</td><td>TBD</td></tr>
+        <tr><td>Bayern Leverkusen</td><td>Chelsea</td><td>26-27 Mar 2026</td><td>TBD</td></tr>
+        <tr><td>Rb Leipzig</td><td>Juventus</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Borussia Dortmund</td><td>Manchester City</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Real Madrid</td><td>Inter Milan</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Santos</td><td>Flamengo</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Ac Milan</td><td>VillaReal</td><td>26-27 March 2026</td><td>TBD</td></tr>
+        <tr><td>Chelsea</td><td>Liverpool</td><td>26-27 March 2026</td><td>TBD</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+
+
+
+
+
+
+<!-- TEAMS SECTION -->
+<div id="teams-section" class="section" style="display: none;">
+  <h2>Teams</h2>
+  <div class="teams-grid">
+    <div class="team-card" onclick="openTeamModal('Manchester United', 'Premier League', '@Hakami')">
+      <h3>Manchester United</h3>
+      <p>Premier League</p>
+      <p>Owner: @Hakami</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Manchester City', 'Premier League', '@Krmalasa')">
+      <h3>Manchester City</h3>
+      <p>Premier League</p>
+      <p>Owner: @Krmalasa</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Liverpool', 'Premier League', '@alec')">
+      <h3>Liverpool</h3>
+      <p>Premier League</p>
+      <p>Owner: @alec</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Chelsea', 'Premier League', '@Gvenexa')">
+      <h3>Chelsea</h3>
+      <p>Premier League</p>
+      <p>Owner: @Gvenexa</p>
+    </div>
+
+    <div class="team-card" onclick="openTeamModal('Real Madrid', 'La Liga', '@Sun')">
+      <h3>Real Madrid</h3>
+      <p>La Liga</p>
+      <p>Owner: @Sun</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Barcelona', 'La Liga', '@Gogota')">
+      <h3>Barcelona</h3>
+      <p>La Liga</p>
+      <p>Owner: @Gogota</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Villarreal', 'La Liga', '@ari')">
+      <h3>Villarreal</h3>
+      <p>La Liga</p>
+      <p>Owner: @ari</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Atletico Madrid', 'La Liga', '@Pedro')">
+      <h3>Atletico Madrid</h3>
+      <p>La Liga</p>
+      <p>Owner: @Pedro</p>
+    </div>
+
+    <div class="team-card" onclick="openTeamModal('AC Milan', 'Serie A', '@LostCore')">
+      <h3>AC Milan</h3>
+      <p>Serie A</p>
+      <p>Owner: @LostCore</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Inter Milan', 'Serie A', 'We are looking for one')">
+      <h3>Inter Milan</h3>
+      <p>Serie A</p>
+      <p>Owner: We are looking for one</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Juventus', 'Serie A', 'looking for one')">
+      <h3>Juventus</h3>
+      <p>Serie A</p>
+      <p>Owner: @Kyo </p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Atalanta', 'Serie A', '@PARZIVAL')">
+      <h3>Atalanta</h3>
+      <p>Serie A</p>
+      <p>Owner: @PARZIVAL</p>
+    </div>
+
+    <div class="team-card" onclick="openTeamModal('Bayern Munich', 'Bundesliga', '@The Unknown')">
+      <h3>Bayern Munich</h3>
+      <p>Bundesliga</p>
+      <p>Owner: @The Unknown</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Borussia Dortmund', 'Bundesliga', '@Cantchatbryulo')">
+      <h3>Borussia Dortmund</h3>
+      <p>Bundesliga</p>
+      <p>Owner: @Cantchatbryulo</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('RB Leipzig', 'Bundesliga', '@SebastianIoan4')">
+      <h3>RB Leipzig</h3>
+      <p>Bundesliga</p>
+      <p>Owner: @SebastianIoan4</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Leverkusen', 'Bundesliga', '@EYAD')">
+      <h3>Leverkusen</h3>
+      <p>Bundesliga</p>
+      <p>Owner: @EYAD</p>
+    </div>
+
+    <div class="team-card" onclick="openTeamModal('Santos', 'Brazil Serie A', 'Owner TBD')">
+      <h3>Santos</h3>
+      <p>Brazil Serie A</p>
+      <p>Owner: @Shota</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Las Palmeras', 'Brazil Serie A', 'Owner TBD')">
+      <h3>Las Palmeras</h3>
+      <p>Brazil Serie A</p>
+      <p>Owner: @Boogerman</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Sao Paulo', 'Brazil Serie A', 'Owner TBD')">
+      <h3>Sao Paulo</h3>
+      <p>Brazil Serie A</p>
+      <p>Owner: @Looking For One</p>
+    </div>
+    <div class="team-card" onclick="openTeamModal('Flamengo', 'Brazil Serie A', 'Owner TBD')">
+      <h3>Flamengo</h3>
+      <p>Brazil Serie A</p>
+      <p>Owner: @Gagagagag11227</p>
+    </div>
+  </div>
+    </div>
+
+    
+  </div>
+</div>
+
+<!-- UCL SECTION -->
+<div id="ucl-section" class="section" style="display:none;">
+  <h2>UEFA Champions League</h2>
+
+  <div class="ucl-groups-grid">
+    <div class="league-container ucl-group">
+      <h3 class="league-name ucl-group-title">Group A</h3>
+      <table class="league-table">
+        <thead><tr><th>Team</th><th>MP</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead>
+        <tbody id="ucl-groupA-body"></tbody>
+      </table>
+    </div>
+    <div class="league-container ucl-group">
+      <h3 class="league-name ucl-group-title">Group B</h3>
+      <table class="league-table">
+        <thead><tr><th>Team</th><th>MP</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead>
+        <tbody id="ucl-groupB-body"></tbody>
+      </table>
+    </div>
+    <div class="league-container ucl-group">
+      <h3 class="league-name ucl-group-title">Group C</h3>
+      <table class="league-table">
+        <thead><tr><th>Team</th><th>MP</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead>
+        <tbody id="ucl-groupC-body"></tbody>
+      </table>
+    </div>
+    <div class="league-container ucl-group">
+      <h3 class="league-name ucl-group-title">Group D</h3>
+      <table class="league-table">
+        <thead><tr><th>Team</th><th>MP</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead>
+        <tbody id="ucl-groupD-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<!-- BOUNCING CHARACTER -->
+<div class="bouncing-character">
+  <div class="character-name">Saddler</div>
+  <img src="character.png" alt="beautiful character" class="character-img">
+
+</div>
+
+<script src="script.js"></script>
+
+<!-- TEAM MODAL POPUP -->
+<div id="team-modal" class="modal" style="display: none;">
+  <div class="modal-overlay" onclick="closeTeamModal()"></div>
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeTeamModal()">×</button>
+    <h2 id="modal-team-name">Team Name</h2>
+    <p class="modal-league" id="modal-team-league">League</p>
+    <div class="modal-owner">
+      <p class="owner-label">Team Owner</p>
+      <p class="owner-name" id="modal-team-owner">@Owner</p>
+    </div>
+    <div class="modal-motivation">
+      <p class="motivation-text" id="modal-team-motivation">Motivational message...</p>
+    </div>
+  </div>
+</div>
+
+<!-- Social Links -->
+<div id="social-links">
+  <a href=https://www.tiktok.com/@tfl.media5 target="_blank" title="TikTok">🎵</a>
+  <a href="https://www.youtube.com/channel/UCrmSjkqiPnZ8Yq15S9Lz1vw" target="_blank" title="YouTube">▶️</a>
+  <a href="https://discord.gg/bmy3HaKtwP" target="_blank" title="Discord">💬</a>
+</div>
